@@ -19,7 +19,7 @@
   if (lb) {
     const img = lb.querySelector("img");
     document.querySelectorAll(".tile[data-full]").forEach(tile => tile.addEventListener("click", () => {
-      img.src = tile.dataset.full; img.alt = tile.dataset.title || ""; lb.classList.add("open");
+      img.src = tile.dataset.full; img.alt = tile.dataset.title || "GMA Air Conditioning project photo"; lb.classList.add("open");
     }));
     const close = () => { lb.classList.remove("open"); img.src = ""; };
     lb.addEventListener("click", e => { if (e.target !== img) close(); });
