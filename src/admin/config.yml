@@ -29,6 +29,8 @@ collections:
       - { label: Short summary (shown on the blog page), name: summary, widget: text }
       - { label: Google description (max ~155 characters), name: description, widget: string, required: false }
       - { label: Main image, name: image, widget: image, required: false }
+      - { label: Image description (alt text), name: imageAlt, widget: string, required: false }
+      - { label: Google title (max 60 characters - leave blank to use Title), name: seoTitle, widget: string, required: false }
       - { label: Post body, name: body, widget: markdown }
 
   - name: pages
