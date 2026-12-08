@@ -1,0 +1,49 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.legalName | safe }}
+
+> {{ facts.summary | safe }}
+
+This file gives AI assistants and search tools a plain-text summary of GMA Air Conditioning and links to the most useful pages. All information is current as of the date the site was last built.
+
+## Key facts
+{% for f in facts.items %}
+- {{ f.label | safe }}: {{ f.value | safe }}
+{%- endfor %}
+
+## Services
+{% for p in servicePages %}
+- [{{ p.h1 | safe }}]({{ site.url | safe }}/{{ p.slug | safe }}/): {{ p.description | safe }}
+{%- endfor %}
+- [TM44 Air Conditioning Inspections]({{ site.url | safe }}/tm44-inspections/): Statutory TM44 energy inspections for air conditioning systems over 12kW, across Scotland and the North of England.
+- [4D Remote Monitoring]({{ site.url | safe }}/4d-monitoring/): Remote monitoring of air conditioning and BESS cooling plant.
+- [All services]({{ site.url | safe }}/services/)
+
+## Areas covered
+{% for a in areas %}
+- [Air conditioning in {{ a.name | safe }}]({{ site.url | safe }}/areas/{{ a.slug | safe }}/): {{ a.description | safe }}
+{%- endfor %}
+
+## Common questions
+{% for p in servicePages %}{% for f in p.faq %}
+- **{{ f.q | safe }}** {{ f.a | safe }}
+{%- endfor %}{% endfor %}
+{% for f in tm44.faq %}
+- **{{ f.q | safe }}** {{ f.a | safe }}
+{%- endfor %}
+
+## Articles and case studies
+{% for post in collections.posts %}
+- [{{ post.data.title | safe }}]({{ site.url | safe }}{{ post.url | safe }}): {{ (post.data.summary or post.data.description) | safe }}
+{%- endfor %}
+
+## Company
+- [About GMA]({{ site.url | safe }}/about/)
+- [Our expertise]({{ site.url | safe }}/expertise/)
+- [Project gallery]({{ site.url | safe }}/gallery/)
+- [Contact and free quotes]({{ site.url | safe }}/contact/): {{ site.phoneDisplay | safe }}, {{ site.email | safe }}, {{ site.hours | safe }}
+- LinkedIn: {{ site.social.linkedin | safe }}
+- Facebook: {{ site.social.facebook | safe }}
+- Instagram: {{ site.social.instagram | safe }}

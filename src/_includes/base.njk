@@ -53,7 +53,18 @@
         "@type": "HVACBusiness",
         "@id": "{{ site.url }}/#business",
         "name": "{{ site.legalName }}",
+        "legalName": "{{ site.legalName }}",
+        "alternateName": ["GMA Air Conditioning", "GMA", "GMA AC"],
+        "description": {{ facts.summary | json | safe }},
+        "slogan": "{{ site.tagline }}",
+        "identifier": { "@type": "PropertyValue", "propertyID": "UK Companies House number", "value": "{{ site.companyNumber }}" },
         "url": "{{ site.url }}/",
+        "priceRange": "££",
+        "currenciesAccepted": "GBP",
+        "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "telephone": "{{ site.phoneLink }}", "email": "{{ site.email }}", "areaServed": "GB", "availableLanguage": "en-GB", "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00" } },
+        "brand": [{ "@type": "Brand", "name": "Daikin" }, { "@type": "Brand", "name": "Mitsubishi Electric" }, { "@type": "Brand", "name": "Toshiba" }],
+        "hasCredential": [{% for c in accreditations.items %}{ "@type": "EducationalOccupationalCredential", "name": {{ c.name | json | safe }} }, {% endfor %}{ "@type": "EducationalOccupationalCredential", "name": "Cyber Essentials Plus" }, { "@type": "EducationalOccupationalCredential", "name": "SEPA Registered Waste Carrier" }],
+        "hasOfferCatalog": { "@type": "OfferCatalog", "name": "HVAC services", "itemListElement": [{% for p in servicePages %}{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": {{ p.h1 | json | safe }}, "url": "{{ site.url }}/{{ p.slug }}/" } }, {% endfor %}{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "TM44 air conditioning inspections", "url": "{{ site.url }}/tm44-inspections/" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "4D remote monitoring", "url": "{{ site.url }}/4d-monitoring/" } }] },
         "logo": "{{ site.url }}/assets/img/brand/gma-logo-full.svg",
         "image": "{{ site.url }}/assets/img/og-image.jpg",
         "telephone": "{{ site.phoneLink }}",
@@ -71,6 +82,9 @@
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
         { "@type": "ListItem", "position": 2, "name": "{{ crumb or title }}", "item": "{{ canonical }}" }
       ] }
+      {%- endif %}
+      {%- if page.url.startsWith("/blog/") and page.url != "/blog/" %},
+      { "@type": "BlogPosting", "headline": {{ title | json | safe }}, "description": {{ description | json | safe }}, "datePublished": "{{ page.date | isoDate }}", "dateModified": "{{ page.date | isoDate }}", "mainEntityOfPage": "{{ canonical }}", "inLanguage": "en-GB", "image": "{{ site.url }}{{ image or '/assets/img/og-image.jpg' }}", "author": { "@id": "{{ site.url }}/#business" }, "publisher": { "@id": "{{ site.url }}/#business" } }
       {%- endif %}
       {%- if schemaExtra %},{{ schemaExtra | safe }}{% endif %}
       {%- if sp %},
