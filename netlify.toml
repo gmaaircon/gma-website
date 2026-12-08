@@ -22,3 +22,7 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
+
+# Ping Bing / IndexNow with every page after each live deploy (helps ChatGPT, Copilot & Bing find updates fast)
+[[plugins]]
+  package = "/netlify/plugins/indexnow"

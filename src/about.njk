@@ -48,4 +48,27 @@ crumb: About
   </div>
 </section>
 
+<section class="section section--soft" id="at-a-glance">
+  <div class="container" style="max-width:900px">
+    <div class="section__head section__head--center">
+      <span class="eyebrow">Key facts</span>
+      <h2>GMA Air Conditioning at a glance</h2>
+      <p class="lead">{{ facts.summary }}</p>
+    </div>
+    <dl class="facts">
+      {%- for f in facts.items %}
+      <div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+<style>
+  .facts { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .facts > div { display: grid; grid-template-columns: 200px 1fr; gap: 1rem; padding: .9rem 1.3rem; border-top: 1px solid var(--line); }
+  .facts > div:first-child { border-top: 0; }
+  .facts dt { font-weight: 800; color: var(--teal); }
+  .facts dd { margin: 0; }
+  @media (max-width: 640px) { .facts > div { grid-template-columns: 1fr; gap: .2rem; } }
+</style>
+
 {% include "accreditations.njk" %}
