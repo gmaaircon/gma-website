@@ -10,7 +10,7 @@ layout: base.njk
 </section>
 <article class="section">
   <div class="container prose">
-    {% if image %}<img src="{{ image }}" alt="{{ imageAlt or title }}" style="border-radius:14px;margin-bottom:2rem">{% endif %}
+    {% if image %}<img src="{{ image }}"{% if imageSmall and imageWidth %} srcset="{{ imageSmall }} 720w, {{ image }} {{ imageWidth }}w" sizes="(max-width: 800px) 92vw, 760px"{% endif %} alt="{{ imageAlt or title }}" fetchpriority="high"{% if imageWidth %} width="{{ imageWidth }}" height="{{ imageHeight }}"{% endif %} style="border-radius:14px;margin-bottom:2rem">{% endif %}
     {{ content | safe }}
     <p style="margin-top:2.5rem"><a class="btn btn--outline" href="/blog/">{% icon "arrow" %} Back to all posts</a></p>
   </div>

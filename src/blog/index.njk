@@ -16,7 +16,7 @@ crumb: Blog
   <div class="container grid grid--3">
     {%- for post in collections.posts %}
     <a class="card post-card" href="{{ post.url }}">
-      {% if post.data.image %}<img src="{{ post.data.image }}" alt="{{ post.data.imageAlt or post.data.title }}" loading="lazy" style="border-radius:10px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%">{% endif %}
+      {% if post.data.image %}<img src="{{ post.data.imageSmall or post.data.image }}"{% if post.data.imageWidth %} width="{{ post.data.imageWidth }}" height="{{ post.data.imageHeight }}"{% endif %} alt="{{ post.data.imageAlt or post.data.title }}" loading="lazy" style="border-radius:10px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%;height:auto">{% endif %}
       <time datetime="{{ post.date | isoDate }}">{{ post.date | ukDate }}</time>
       <h2 class="h3" style="margin-top:.4rem">{{ post.data.title }}</h2>
       <p>{{ post.data.summary }}</p>
