@@ -3,7 +3,7 @@
     <p class="accred__label">Our accreditations</p>
     <div class="accred__row">
       {%- for a in accreditations.items %}
-        {%- if a.logo %}<img src="{{ a.logo }}" alt="{{ a.name }}" loading="lazy" title="{{ a.name }}">{% else %}<span class="accred__text">{{ a.name }}</span>{% endif %}
+        {%- if a.logo %}<img src="{{ a.logo }}" alt="{{ a.name }}" loading="lazy"{% if a.width %} width="{{ a.width }}" height="{{ a.height }}"{% endif %} title="{{ a.name }}">{% else %}<span class="accred__text">{{ a.name }}</span>{% endif %}
       {%- endfor %}
       <div class="accred__ce"><iframe src="{{ site.cyberEssentialsWidget }}" title="Cyber Essentials Plus certificate" loading="lazy" scrolling="no"></iframe></div>
     </div>

@@ -2,39 +2,57 @@
   "items": [
     {
       "name": "Mitsubishi Electric Accredited Installer",
-      "logo": "/assets/img/accreditations/mitsubishi-electric.webp"
+      "logo": "/assets/img/accreditations/mitsubishi-electric.webp",
+      "width": 247,
+      "height": 160
     },
     {
       "name": "Daikin Certified Installer",
-      "logo": "/assets/img/accreditations/daikin.webp"
+      "logo": "/assets/img/accreditations/daikin.webp",
+      "width": 360,
+      "height": 106
     },
     {
       "name": "SafeContractor Approved",
-      "logo": "/assets/img/accreditations/safecontractor.webp"
+      "logo": "/assets/img/accreditations/safecontractor.webp",
+      "width": 160,
+      "height": 160
     },
     {
       "name": "REFCOM F-Gas Registered",
-      "logo": "/assets/img/accreditations/refcom.webp"
+      "logo": "/assets/img/accreditations/refcom.webp",
+      "width": 360,
+      "height": 158
     },
     {
       "name": "Sterling Accreditation",
-      "logo": "/assets/img/accreditations/sterling.webp"
+      "logo": "/assets/img/accreditations/sterling.webp",
+      "width": 323,
+      "height": 160
     },
     {
       "name": "Achilles Silver Plus",
-      "logo": "/assets/img/accreditations/achilles.webp"
+      "logo": "/assets/img/accreditations/achilles.webp",
+      "width": 278,
+      "height": 160
     },
     {
       "name": "4D Monitoring Partner",
-      "logo": "/assets/img/accreditations/4d-monitoring.webp"
+      "logo": "/assets/img/accreditations/4d-monitoring.webp",
+      "width": 160,
+      "height": 160
     },
     {
       "name": "Toshiba HVAC 7-Year Warranty Partner",
-      "logo": "/assets/img/uploads/19247.png"
+      "logo": "/assets/img/uploads/19247.png",
+      "width": 394,
+      "height": 394
     },
     {
       "name": "The F-Gas Register",
-      "logo": "/assets/img/uploads/19246.png"
+      "logo": "/assets/img/uploads/19246.png",
+      "width": 150,
+      "height": 116
     }
   ]
 }
