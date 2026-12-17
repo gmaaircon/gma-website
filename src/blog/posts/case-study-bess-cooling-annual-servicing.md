@@ -46,7 +46,7 @@ Servicing every unit to the same standard showed up problems that would otherwis
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0">
   <figure style="margin:0"><img src="/assets/img/case-studies/bess-ac-oil-residue-sm.webp" alt="Inside a battery container cooling unit, with oil residue in the condenser coil chamber" loading="lazy" width="720" height="960" style="width:100%;height:auto;border-radius:10px"><figcaption style="font-size:.85rem;margin-top:.4rem">Oil residue in the condenser coil chamber, a sign of a refrigerant leak</figcaption></figure>
-  <figure style="margin:0"><img src="/assets/img/case-studies/bess-ac-controller-alarm-sm.webp" alt="Cooling unit controller showing an active pressure sensor alarm" loading="lazy" width="720" height="960" style="width:100%;height:auto;border-radius:10px"><figcaption style="font-size:.85rem;margin-top:.4rem">Unit controller showing an active pressure sensor alarm</figcaption></figure>
+  <figure style="margin:0"><img src="/assets/img/case-studies/bess-ac-controller-screen-sm.webp" alt="Cooling unit controller showing an active pressure sensor alarm" loading="lazy" width="720" height="960" style="width:100%;height:auto;border-radius:10px"><figcaption style="font-size:.85rem;margin-top:.4rem">Unit controller showing an active pressure sensor alarm</figcaption></figure>
 </div>
 
 Each fault was written up in that unit's report with a recommendation, so the operator could approve the follow-up work.
