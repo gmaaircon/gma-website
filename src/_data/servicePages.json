@@ -286,6 +286,10 @@
         "text": "We plan visits around remote and rural locations, site access rules and operator requirements, and report clearly so asset managers can track the condition of every unit."
       }
     ],
+    "caseStudy": {
+      "url": "/blog/case-study-bess-cooling-annual-servicing/",
+      "title": "Annual cooling servicing at six battery storage (BESS) sites"
+    },
     "faq": [
       {
         "q": "Do you work on existing BESS sites?",

@@ -30,6 +30,7 @@ eleventyComputed:
     {% if s.text %}<p>{{ s.text }}</p>{% endif %}
     {% if s.list %}<ul class="checklist" style="grid-template-columns:1fr;margin-bottom:1.5rem">{% for i in s.list %}<li>{% icon "check" %} {{ i }}</li>{% endfor %}</ul>{% endif %}
     {%- endfor %}
+    {% if sp.caseStudy %}<p><strong>Case study:</strong> <a href="{{ sp.caseStudy.url }}">{{ sp.caseStudy.title }}</a></p>{% endif %}
   </div>
 </section>
 
