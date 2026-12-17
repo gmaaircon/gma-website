@@ -4,6 +4,9 @@ date: 2026-11-22
 summary: "Two Daikin split systems designed, installed and commissioned for the library in a Scottish NHS hospital's education centre."
 description: "Case study: GMA Air Conditioning installed and commissioned two Daikin split air conditioning systems for an NHS hospital education centre library in Scotland."
 image: /assets/img/case-studies/library-ac-outdoor-unit.webp
+imageWidth: 900
+imageHeight: 1200
+imageSmall: /assets/img/case-studies/library-ac-outdoor-unit-sm.webp
 imageAlt: "Daikin Sky Air outdoor condensing unit installed on a raised base outside the NHS hospital education centre library"
 seoTitle: "NHS Hospital Library Air Conditioning Case Study | GMA"
 ---

@@ -96,7 +96,7 @@ bodyClass: home
     </div>
     <div class="grid grid--4">
       {%- for g in gallery.items %}{% if g.home %}
-      <figure class="tile" style="margin:0"><img src="{{ g.thumb or g.image }}" alt="{{ g.title }}" loading="lazy"><figcaption class="tile__cap"><small>{{ g.category }}</small>{{ g.title }}</figcaption></figure>
+      <figure class="tile" style="margin:0"><img src="{{ g.thumb or g.image }}" alt="{{ g.title }}"{% if g.thumbWidth %} width="{{ g.thumbWidth }}" height="{{ g.thumbHeight }}"{% endif %} loading="lazy"><figcaption class="tile__cap"><small>{{ g.category }}</small>{{ g.title }}</figcaption></figure>
       {%- endif %}{% endfor %}
     </div>
     <p style="text-align:center;margin-top:2rem"><a class="btn btn--outline" href="/gallery/">View full gallery {% icon "arrow" %}</a></p>
