@@ -3,10 +3,11 @@ layout: base.njk
 title: "Air Conditioning Edinburgh & Scotland | GMA Air Conditioning"
 description: "Air conditioning installation, servicing & repairs across Edinburgh, Scotland & the North of England. F-Gas certified engineers, 25+ years' experience."
 heroImage: /assets/img/hero-rooftop.webp
+heroImageSmall: /assets/img/hero-rooftop-sm.webp
 bodyClass: home
 ---
 <section class="hero">
-  <div class="hero__bg" style="background-image:url('/assets/img/hero-rooftop.webp')" role="img" aria-label="Rooftop air conditioning condensers installed by GMA"></div>
+  <div class="hero__bg" role="img" aria-label="Rooftop air conditioning condensers installed by GMA"></div>
   <div class="container">
     <div class="hero__inner">
       <span class="eyebrow">{{ home.heroEyebrow }}</span>
@@ -35,7 +36,7 @@ bodyClass: home
       {%- for p in home.aboutText %}<p>{{ p }}</p>{% endfor %}
       <a class="btn btn--outline" href="/about/">Learn more about us {% icon "arrow" %}</a>
     </div>
-    <div class="split__img"><img src="/assets/img/gallery/daikin-vrv-commercial.webp" alt="Daikin VRV commercial system installed by GMA engineers" loading="lazy" width="1400" height="1400"></div>
+    <div class="split__img"><img src="/assets/img/gallery/daikin-vrv-commercial.webp" srcset="/assets/img/gallery/daikin-vrv-commercial-sm.webp 640w, /assets/img/gallery/daikin-vrv-commercial.webp 1400w" sizes="(max-width: 900px) 92vw, 570px" alt="Daikin VRV commercial system installed by GMA engineers" loading="lazy" width="1400" height="1400"></div>
   </div>
 </section>
 
@@ -77,7 +78,7 @@ bodyClass: home
 
 <section class="section section--soft">
   <div class="container split">
-    <div class="split__img"><img src="/assets/img/gallery/mitsubishi-electric-service.webp" alt="GMA engineer servicing a Mitsubishi Electric system" loading="lazy" width="1400" height="1050"></div>
+    <div class="split__img"><img src="/assets/img/gallery/mitsubishi-electric-service.webp" srcset="/assets/img/gallery/mitsubishi-electric-service-sm.webp 640w, /assets/img/gallery/mitsubishi-electric-service.webp 1400w" sizes="(max-width: 900px) 92vw, 570px" alt="GMA engineer servicing a Mitsubishi Electric system" loading="lazy" width="1400" height="1050"></div>
     <div>
       <span class="eyebrow">Why GMA</span>
       <h2>Why Choose GMA Air Conditioning?</h2>
@@ -96,7 +97,7 @@ bodyClass: home
     </div>
     <div class="grid grid--4">
       {%- for g in gallery.items %}{% if g.home %}
-      <figure class="tile" style="margin:0"><img src="{{ g.thumb or g.image }}" alt="{{ g.title }}" loading="lazy"><figcaption class="tile__cap"><small>{{ g.category }}</small>{{ g.title }}</figcaption></figure>
+      <figure class="tile" style="margin:0"><img src="{{ g.thumb or g.image }}" alt="{{ g.title }}" loading="lazy"{% if g.width %} width="{{ g.width }}" height="{{ g.height }}"{% endif %}><figcaption class="tile__cap"><small>{{ g.category }}</small>{{ g.title }}</figcaption></figure>
       {%- endif %}{% endfor %}
     </div>
     <p style="text-align:center;margin-top:2rem"><a class="btn btn--outline" href="/gallery/">View full gallery {% icon "arrow" %}</a></p>

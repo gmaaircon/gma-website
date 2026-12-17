@@ -40,11 +40,10 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/brand/gma-logo-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/mulish-latin.woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ build }}">
-  {% if heroImage %}<link rel="preload" as="image" href="{{ heroImage }}">{% endif %}
+  {% if heroImage %}<link rel="preload" as="image" href="{{ heroImage }}" fetchpriority="high"{% if heroImageSmall %} media="(min-width: 701px)"{% endif %}>{% endif %}
+  {% if heroImageSmall %}<link rel="preload" as="image" href="{{ heroImageSmall }}" fetchpriority="high" media="(max-width: 700px)">{% endif %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,7 +55,7 @@
         "legalName": "{{ site.legalName }}",
         "alternateName": ["GMA Air Conditioning", "GMA", "GMA AC"],
         "description": {{ facts.summary | json | safe }},
-        "slogan": "{{ site.tagline }}",
+        "slogan": {{ site.tagline | json | safe }},
         "identifier": { "@type": "PropertyValue", "propertyID": "UK Companies House number", "value": "{{ site.companyNumber }}" },
         "url": "{{ site.url }}/",
         "priceRange": "££",
@@ -76,11 +75,11 @@
         "sameAs": ["{{ site.social.facebook }}", "{{ site.social.instagram }}", "{{ site.social.linkedin }}"]
       },
       { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.name }}", "inLanguage": "en-GB", "publisher": { "@id": "{{ site.url }}/#business" } },
-      { "@type": "WebPage", "url": "{{ canonical }}", "name": "{{ title }}", "description": "{{ description }}", "isPartOf": { "@id": "{{ site.url }}/#website" }, "inLanguage": "en-GB" }
+      { "@type": "WebPage", "url": "{{ canonical }}", "name": {{ fullTitle | json | safe }}, "description": {{ description | json | safe }}, "isPartOf": { "@id": "{{ site.url }}/#website" }, "inLanguage": "en-GB" }
       {%- if page.url != "/" %},
       { "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
-        { "@type": "ListItem", "position": 2, "name": "{{ crumb or title }}", "item": "{{ canonical }}" }
+        { "@type": "ListItem", "position": 2, "name": {{ (crumb or title) | json | safe }}, "item": "{{ canonical }}" }
       ] }
       {%- endif %}
       {%- if page.url.startsWith("/blog/") and page.url != "/blog/" %},
