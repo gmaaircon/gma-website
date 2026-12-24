@@ -4,6 +4,8 @@ date: 2026-11-20
 summary: "If your building's air conditioning adds up to more than 12kW, you are legally required to hold a valid TM44 report. Here's what that means in practice."
 description: "Find out whether your building needs a TM44 air conditioning inspection, how often in Scotland, who is responsible and what the report includes."
 image: /assets/img/tm44-hero.webp
+imageWidth: 1024
+imageHeight: 768
 imageAlt: "Ceiling-mounted air conditioning units with exposed ductwork and refrigerant pipework in a commercial building"
 seoTitle: "Does Your Building Need a TM44 Inspection? | GMA"
 ---
