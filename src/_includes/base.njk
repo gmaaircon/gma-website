@@ -72,7 +72,7 @@
         "areaServed": [{% for a in areas %}{ "@type": "Place", "name": "{{ a.name }}" }, {% endfor %}{ "@type": "Place", "name": "Scotland" }],
         "knowsAbout": ["Air conditioning installation", "Air conditioning maintenance", "Air conditioning repair", "TM44 air conditioning inspections", "F-Gas leak checks", "SHTM 03-01 AHU inspections", "BESS cooling", "Heat pumps", "Air source heat pump servicing", "Unvented hot water cylinder servicing"],
         "openingHours": ["Mo-Fr 08:00-17:00"],
-        "sameAs": ["{{ site.social.facebook }}", "{{ site.social.instagram }}", "{{ site.social.linkedin }}"]
+        "sameAs": ["{{ site.social.facebook }}", "{{ site.social.instagram }}", "{{ site.social.linkedin }}", "{{ site.directories.tradesmenOnline }}"]
       },
       { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.name }}", "inLanguage": "en-GB", "publisher": { "@id": "{{ site.url }}/#business" } },
       { "@type": "WebPage", "url": "{{ canonical }}", "name": {{ fullTitle | json | safe }}, "description": {{ description | json | safe }}, "isPartOf": { "@id": "{{ site.url }}/#website" }, "inLanguage": "en-GB" }
