@@ -14,15 +14,15 @@
     },
     {
       "name": "SafeContractor Approved",
-      "logo": "/assets/img/accreditations/safecontractor.webp",
-      "width": 160,
-      "height": 160
+      "logo": "/assets/img/accreditations/safecontractor-sm.webp",
+      "width": 120,
+      "height": 120
     },
     {
       "name": "REFCOM F-Gas Registered",
-      "logo": "/assets/img/accreditations/refcom.webp",
-      "width": 360,
-      "height": 158
+      "logo": "/assets/img/accreditations/refcom-sm.webp",
+      "width": 274,
+      "height": 120
     },
     {
       "name": "Sterling Accreditation",
@@ -44,13 +44,13 @@
     },
     {
       "name": "Toshiba HVAC 7-Year Warranty Partner",
-      "logo": "/assets/img/uploads/19247.png",
-      "width": 394,
-      "height": 394
+      "logo": "/assets/img/accreditations/toshiba-warranty.webp",
+      "width": 120,
+      "height": 120
     },
     {
       "name": "The F-Gas Register",
-      "logo": "/assets/img/uploads/19246.png",
+      "logo": "/assets/img/accreditations/fgas-register.webp",
       "width": 150,
       "height": 116
     }
